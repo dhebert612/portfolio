@@ -1,0 +1,60 @@
+/* Project Card */
+.project-card {
+  border: 1px solid #e6efe8;
+  border-radius: 12px;
+  padding: 16px;
+  background: #f6fbf7; /* light greenish card */
+  color: var(--text-color);
+}
+
+.project-card-title {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.project-card-tagline {
+  margin-top: 8px;
+  color: var(--text-color);
+  opacity: 0.85;
+}
+
+/* Tech Tags */
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tech-tag {
+  font-size: 12px;
+  padding: 4px 8px;
+  border: 1px solid #4b5563;
+  border-radius: 999px;
+  color: #d1d5db;
+  background-color: #111827;
+}
+
+/* Project Links */
+.project-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.project-details-btn {
+  margin-left: auto;
+  border: 1px solid #4b5563;
+  background: #111827;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+  color: #e5e7eb;
+  transition: all 0.2s;
+}
+
+.project-details-btn:hover {
+  background-color: #374151;
+  border-color: #6b7280;
+  color: #ffffff;
+}
