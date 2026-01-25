@@ -3,7 +3,7 @@ import { Home } from "../pages/Home";
 import { Project } from "../pages/Project";
 import { Experience } from "../pages/Experience";
 import { Contact } from "../pages/Contact";
-import { Navbar } from "../components/NavBar";
+import { Navbar } from "../components/Navbar";
 import "../style/App.css";
 
 export default function App() {

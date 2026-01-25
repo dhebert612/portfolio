@@ -70,9 +70,9 @@
 }
 
 .home-links a:hover {
-  color: #a0845c;
+  color: var(--text-color);
   text-decoration: underline;
-}
+} 
 
 @media (max-width: 640px) {
   .home-title {
@@ -100,10 +100,10 @@
 /* Section Styles */
 .section-title {
   margin-bottom: 24px;
-  color: #1a1a1a;
+  color: var(--text-color);
   font-size: 24px;
   font-weight: 600;
-}
+} 
 
 /* Projects Grid */
 .projects-grid {

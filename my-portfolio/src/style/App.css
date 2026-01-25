@@ -22,6 +22,24 @@
   padding: 40px 20px;
 }
 
+/* Page-specific container: left-align page content while keeping app centered */
+.page-container {
+  align-self: center; /* center the page container horizontally */
+  width: 100%;
+  max-width: 680px; /* reduced from 980px ≈30% narrower */
+  text-align: left;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media (max-width: 720px) {
+  .page-container {
+    max-width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+} 
+
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -55,5 +73,5 @@
 }
 
 .read-the-docs {
-  color: #888;
+  color: var(--text-color);
 }

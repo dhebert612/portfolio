@@ -12,7 +12,7 @@ export function Home() {
           </h1>
 
           <p className="home-subtitle">
-            Computer Science student focused on web full stack developer and focus on performance ensuring clean and responsive websites.
+            Computer Science student focused on web full stack developer and on performance ensuring clean and responsive websites.
           </p>
 
           <div className="home-links">
