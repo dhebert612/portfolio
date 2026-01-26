@@ -54,8 +54,32 @@
 
 @media (max-width: 640px) {
   .navbar {
-    width: 64px;
-    gap: 18px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    width: 100vw;
+    height: 56px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0;
+    border-left: none;
+    border-top: 2px solid #d4c4b9;
+    background: #fff;
+    z-index: 1000;
+  }
+  .nav-link {
+    flex: 1 1 0;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    border-left: none;
+    border-top: none;
+    border-bottom: none;
+    border-right: none;
+    font-size: 10px;
   }
   .nav-label {
     display: none; /* hide labels on small screens */
@@ -63,5 +87,11 @@
   .nav-icon {
     width: 22px;
     height: 22px;
+  }
+  .nav-link.active {
+    border-left: none;
+    border-top: 4px solid rgba(59,47,36,0.12);
+    padding-left: 0;
+    padding-top: 8px;
   }
 }

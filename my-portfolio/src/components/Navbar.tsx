@@ -27,6 +27,14 @@ export function Navbar() {
         <span className="nav-label">Experience</span>
       </NavLink>
 
+      {/* <NavLink to="/about" className={({isActive}) => "nav-link" + (isActive ? " active" : "") } aria-label="About">
+        <svg className="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 20c0-4 4-6 8-6s8 2 8 6" />
+        </svg>
+        <span className="nav-label">About</span>
+      </NavLink> */}
+
       <NavLink to="/contact" className={({isActive}) => "nav-link" + (isActive ? " active" : "") } aria-label="Contact">
         <svg className="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M3 7.5l9 6 9-6" />
