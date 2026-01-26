@@ -47,9 +47,23 @@ export function ProjectCard({ project, onOpen }: Props) {
           </a>
         )}
         {project.links.demo && (
-          <a onClick={(e) => e.stopPropagation()} href={project.links.demo} target="_blank" rel="noreferrer">
-            Demo
-          </a>
+          project.links.demo.endsWith(".mp4") ? (
+            <a
+              onClick={(e) => {
+                e.stopPropagation();
+                e.preventDefault();
+                if (onOpen) onOpen(project);
+                else window.open(project.links.demo, "_blank", "noopener,noreferrer");
+              }}
+              href={project.links.demo}
+            >
+              Demo
+            </a>
+          ) : (
+            <a onClick={(e) => e.stopPropagation()} href={project.links.demo} target="_blank" rel="noreferrer">
+              Demo
+            </a>
+          )
         )}
         {onOpen && (
           <button

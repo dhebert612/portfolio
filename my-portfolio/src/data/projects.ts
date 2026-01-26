@@ -12,6 +12,9 @@ export type Project = {
     featured?: boolean;
 }
 
+import fireworksVideo from "./fireworks.mp4";
+import chatVideo from "./Chat.mp4";
+
 export const projects: Project[] = [
   {
     slug: "planet-viewer",
@@ -43,7 +46,7 @@ export const projects: Project[] = [
     ],
     links: {
       repo: "https://gitlab.com/dawson-cst-cohort-2026/510/section1/hebert/fireworksSimulator",
-      demo: "/data/fireworks.mp4"
+      demo: fireworksVideo
     },
     featured: false,
   },
@@ -59,8 +62,8 @@ export const projects: Project[] = [
       "Designed message/event payloads for reliable fan-out and UI updates."
     ],
     links: {
-      // repo: "https://...",
-      // demo: "https://..."
+      repo: "https://gitlab.com/dawson-cst-cohort-2026/540/students/DavidH/a2-distribute",
+      demo: chatVideo
     },
     featured: true,
   },
