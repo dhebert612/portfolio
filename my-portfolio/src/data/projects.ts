@@ -58,7 +58,6 @@ export const projects: Project[] = [
     highlights: [
       "Built a WebSocket server broadcasting realtime chat with history replay for new clients.",
       "Streamed temperature/humidity (and image feeds) from MQTT topics into a live dashboard UI.",
-      "Persisted chat history to CSV and restored it on server startup for continuity.",
       "Designed message/event payloads for reliable fan-out and UI updates."
     ],
     links: {
