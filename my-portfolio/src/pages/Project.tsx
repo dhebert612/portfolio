@@ -5,7 +5,6 @@ import { ProjectModal } from "../components/ProjectModal";
 
 export function Project() {
   const [selected, setSelected] = useState<ProjectType | null>(null);
-  const featured = projects.filter((p) => p.featured);
 
   return (
     <div className="page-container">
