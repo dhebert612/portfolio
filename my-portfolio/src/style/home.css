@@ -72,7 +72,25 @@
 .home-links a:hover {
   color: var(--text-color);
   text-decoration: underline;
-} 
+}
+
+/* Download Resume Button */
+.download-resume-button {
+  display: inline-block;
+  background-color: #5a4a3a;
+  color: #d4c5b0;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s;
+  margin-top: 64px;
+}
+
+.download-resume-button:hover {
+  background-color: #6b5a4a;
+  color: #e8dcc8;
+  text-decoration: none;
+}
 
 @media (max-width: 640px) {
   .home-title {
