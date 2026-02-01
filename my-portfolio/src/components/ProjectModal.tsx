@@ -79,7 +79,7 @@ export function ProjectModal({ project, onClose }: Props) {
         <h3>Highlights</h3>
         <ul>
           {project.highlights.map((h, idx) => (
-            <li key={idx}>{h}</li>
+            <li key={idx} dangerouslySetInnerHTML={{ __html: h }} />
           ))}
         </ul>
 

@@ -22,10 +22,10 @@ export const projects: Project[] = [
     tagline: "Web app that shows visible planets with a 3D viewer.",
     tech: ["React", "JavaScript", "Three.js / R3F", "Node", "MongoDB", "Express"],
     highlights: [
-      "Calculated planetary positions using an astronomy library.",
+      "Calculated planetary positions using an <strong>astronomy library</strong>.",
       "Built a 3D planet sphere viewer and optimized performance.",
       "Led a small team and coordinated features and reviews.",
-      "Created a API which returns planet coordinates based on time and location."
+      "Created an <strong>API</strong> which returns planet coordinates based on time and location."
     ],
     links: {
       repo: "https://gitlab.com/dawson-cst-cohort-2026/520/section1/teams/Team-F13/520-project-ionita-hebert-nadarajah",
@@ -40,9 +40,9 @@ export const projects: Project[] = [
     tech: ["C#", ".NET", "MonoGame", "OOP", "Design Patterns"],
     highlights: [
       "Simulated particles with gravity, impulses, lifespan decay, and momentum inheritance for realistic bursts.",
-      "Applied interface-driven design with immutable models and guard clauses for safer state management.",
-      "Used Factory pattern and lazy initialization to control object creation and improve performance characteristics.",
-      "Built reusable effect/pattern abstractions to generate varied firework behaviors."
+      "Applied <strong>interface-driven design</strong> with <strong>immutable models</strong> and guard clauses for safer state management.",
+      "Used <strong>Factory pattern</strong> and <strong>lazy initialization</strong> to control object creation and improve performance characteristics.",
+      "Built reusable <strong>effect/pattern abstractions</strong> to generate varied firework behaviors."
     ],
     links: {
       repo: "https://gitlab.com/dawson-cst-cohort-2026/510/section1/hebert/fireworksSimulator",
@@ -56,9 +56,9 @@ export const projects: Project[] = [
     tagline: "WebSocket chat with history replay plus an MQTT-powered sensor dashboard.",
     tech: ["Python", "WebSockets", "MQTT", "JavaScript"],
     highlights: [
-      "Built a WebSocket server broadcasting realtime chat with history replay for new clients.",
-      "Streamed temperature/humidity (and image feeds) from MQTT topics into a live dashboard UI.",
-      "Designed message/event payloads for reliable fan-out and UI updates."
+      "Built a <strong>WebSocket server</strong> broadcasting realtime chat with history replay for new clients.",
+      "Streamed temperature/humidity (and image feeds) from <strong>MQTT topics</strong> into a live dashboard UI.",
+      "Designed <strong>message/event payloads</strong> for reliable fan-out and UI updates."
     ],
     links: {
       repo: "https://gitlab.com/dawson-cst-cohort-2026/540/students/DavidH/a2-distribute",
@@ -72,10 +72,10 @@ export const projects: Project[] = [
     tagline: "Flask REST API for scheduling with roles, JWT auth, and PostgreSQL.",
     tech: ["Flask", "PostgreSQL", "JWT", "Docker"],
     highlights: [
-      "Implemented RESTful APIs with role-based access control for students, teachers, and admins.",
-      "Added JWT authentication with refresh tokens; structured the app using Blueprints + factory pattern.",
+      "Implemented <strong>RESTful APIs</strong> with role-based access control for students, teachers, and admins.",
+      "Added <strong>JWT authentication</strong> with refresh tokens; structured the app using <strong>Blueprints</strong> + <strong>factory pattern</strong>.",
       "Introduced simple caching for frequently accessed data to reduce repeated queries.",
-      "Containerized the service with Docker for reproducible local and deployment environments."
+      "Containerized the service with <strong>Docker</strong> for reproducible local and deployment environments."
     ],
     links: {
       // repo: "https://...",
