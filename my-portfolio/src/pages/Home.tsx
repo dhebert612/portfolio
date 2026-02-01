@@ -24,6 +24,11 @@ export function Home() {
             </a>
             <a href="mailto:davidalexandre612@gmail.com">Email</a>
           </div>
+          <div>
+            <a href="../../static/DavidCv.docx" download className="download-resume-button">
+              Download Resume
+            </a>
+          </div>
         </div>
       </header>
     </div>
