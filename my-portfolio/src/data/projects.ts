@@ -13,7 +13,6 @@ export type Project = {
 }
 
 import fireworksVideo from "./fireworks.mp4";
-import chatVideo from "./Chat.mp4";
 
 export const projects: Project[] = [
   {
@@ -28,8 +27,23 @@ export const projects: Project[] = [
       "Created an <strong>API</strong> which returns planet coordinates based on time and location."
     ],
     links: {
-      repo: "https://gitlab.com/dawson-cst-cohort-2026/520/section1/teams/Team-F13/520-project-ionita-hebert-nadarajah",
-      live: "http://16.52.156.183:3001/",
+      repo: "https://github.com/dhebert612/skydar",
+    },
+    featured: true,
+  },
+  {
+    slug: "steamless",
+    title: "Steamless",
+    tagline: "Steam game discovery platform built with a four-person Agile team.",
+    tech: ["Next.js", "TypeScript", "Prisma", "Azure SQL"],
+    highlights: [
+      "Built the <strong>Comments, Friends Feed, and Reviews</strong> features end-to-end, along with the shared database layer using Prisma.",
+      "Favored <strong>Server Components</strong> over client-side fetching to reduce bundle size and improve page load performance.",
+      "Collaborated with a four-person team using <strong>merge requests, code reviews</strong>, and Agile sprints.",
+      "Gave a lightning talk on Next.js anti-patterns, specifically the misuse of <code>useEffect</code> + client fetch instead of Server Components."
+    ],
+    links: {
+      repo: "https://github.com/dhebert612/steamless",
     },
     featured: true,
   },
@@ -45,26 +59,10 @@ export const projects: Project[] = [
       "Built reusable <strong>effect/pattern abstractions</strong> to generate varied firework behaviors."
     ],
     links: {
-      repo: "https://gitlab.com/dawson-cst-cohort-2026/510/section1/hebert/fireworksSimulator",
+      repo: "https://github.com/dhebert612/firework-simulator",
       demo: fireworksVideo
     },
     featured: false,
-  },
-  {
-    slug: "realtime-chat-sensor-dashboard",
-    title: "Realtime Chat + Sensor Dashboard",
-    tagline: "WebSocket chat with history replay plus an MQTT-powered sensor dashboard.",
-    tech: ["Python", "WebSockets", "MQTT", "JavaScript"],
-    highlights: [
-      "Built a <strong>WebSocket server</strong> broadcasting realtime chat with history replay for new clients.",
-      "Streamed temperature/humidity (and image feeds) from <strong>MQTT topics</strong> into a live dashboard UI.",
-      "Designed <strong>message/event payloads</strong> for reliable fan-out and UI updates."
-    ],
-    links: {
-      repo: "https://gitlab.com/dawson-cst-cohort-2026/540/students/DavidH/a2-distribute",
-      demo: chatVideo
-    },
-    featured: true,
   },
   {
     slug: "office-hour-scheduler",
@@ -78,8 +76,7 @@ export const projects: Project[] = [
       "Containerized the service with <strong>Docker</strong> for reproducible local and deployment environments."
     ],
     links: {
-      // repo: "https://...",
-      // live: "https://..."
+      repo: "https://github.com/dhebert612/office-hour-scheduler",
     },
     featured: true,
   }

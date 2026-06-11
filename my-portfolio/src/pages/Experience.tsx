@@ -5,19 +5,12 @@ type SkillGroup = {
 
 const skillGroups: SkillGroup[] = [
   {
-    title: "Summary",
-    items: [
-      "Graduating Computer Science Technology student at Dawson College (Montréal, expected May 2026).",
-      "Built full-stack web apps, realtime systems (WebSockets/MQTT), and C# simulations.",
-    ],
-  },
-  {
     title: "Languages",
     items: ["TypeScript", "JavaScript", "Python", "C#", "Java", "SQL", "Bash"],
   },
   {
     title: "Frontend",
-    items: ["React", "HTML", "CSS"],
+    items: ["React", "Next.js", "HTML", "CSS"],
   },
   {
     title: "Backend",
@@ -25,19 +18,15 @@ const skillGroups: SkillGroup[] = [
   },
   {
     title: "Databases & Caching",
-    items: ["PostgreSQL", "MongoDB",],
-  },
-  {
-    title: "Realtime / Messaging",
-    items: ["MQTT", "Pub/Sub", "Event-driven systems"],
+    items: ["PostgreSQL", "MongoDB", "Supabase"],
   },
   {
     title: "DevOps & Tooling",
-    items: ["Docker", "Git", "GitLab CI/CD", "Linux"],
+    items: ["Docker", "Git", "GitLab CI/CD", "Linux", "AWS", "n8n"],
   },
   {
     title: "Testing & Quality",
-    items: ["Pytest", "unit test", "ESLint"],
+    items: ["Pytest", "Mocha/Chai", "ESLint"],
   },
   {
     title: "Concepts",
@@ -56,14 +45,28 @@ export function Experience() {
     <div className="page-container">
       <h1>Experience</h1>
       <p>
-        Graduating Computer Science Technology student at Dawson College (Montréal,
-        expected May 2026). Focused on full-stack development, backend systems, and
-        realtime apps.
+        Computer Science Technology graduate from Dawson College (Montréal, May 2026).
+        Focused on full-stack development, data pipelines, and automation engineering.
       </p>
 
-      {skillGroups
-        .filter((g) => g.title !== "Summary")
-        .map((group) => (
+      <section style={{ marginTop: 24 }}>
+        <h2 style={{ marginBottom: 12 }}>Work Experience</h2>
+
+        <div style={{ marginBottom: 20 }}>
+          <p style={{ fontWeight: 600, marginBottom: 2 }}>Data Engineering Intern — GrayRock Consulting</p>
+          <p style={{ color: "var(--color-muted, #888)", marginBottom: 8, fontSize: "0.9em" }}>Apr 2026 – May 2026 · Montréal, QC</p>
+          <ul style={{ paddingLeft: 20, margin: 0 }}>
+            <li>Built automated multi-vendor data ingestion pipelines using <strong>n8n</strong> with the <strong>Shopify GraphQL API</strong> as a primary data source.</li>
+            <li>Designed a five-layer catalog architecture backed by <strong>Supabase/PostgreSQL</strong> for data transformation and storage.</li>
+            <li>Implemented data validation and enforced dev/prod separation across pipeline layers.</li>
+            <li>Archived processed data to <strong>Google Cloud Storage</strong> and documented pipeline behavior for handoff.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section style={{ marginTop: 24 }}>
+        <h2 style={{ marginBottom: 12 }}>Skills</h2>
+        {skillGroups.map((group) => (
           <section key={group.title} style={{ marginTop: 16 }}>
             <p style={{ marginBottom: 8, fontWeight: 600 }}>{group.title}:</p>
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
@@ -75,6 +78,7 @@ export function Experience() {
             </div>
           </section>
         ))}
+      </section>
     </div>
   );
 }

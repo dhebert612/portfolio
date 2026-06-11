@@ -12,12 +12,12 @@ export function Home() {
           </h1>
 
           <p className="home-subtitle">
-            Computer Science student focused on full stack web development and performance, ensuring clean and responsive websites.
+            Computer Science graduate with experience in full-stack development, data pipelines, and an interest in automation.
           </p>
 
           <div className="home-links">
-            <a href="https://gitlab.com/dhebert01" target="_blank" rel="noreferrer">
-              Gitlab
+            <a href="https://github.com/dhebert612" target="_blank" rel="noreferrer">
+              GitHub
             </a>
             <a href="https://www.linkedin.com/in/david-hebert-377590383/" target="_blank" rel="noreferrer">
               LinkedIn
@@ -25,7 +25,7 @@ export function Home() {
             <a href="mailto:davidalexandre612@gmail.com">Email</a>
           </div>
           <div>
-            <a href="../static/DavidCv.docx" download className="download-resume-button">
+            <a href="../static/David_Hebert_CV_EN.pdf" download className="download-resume-button">
               Download Resume
             </a>
           </div>
